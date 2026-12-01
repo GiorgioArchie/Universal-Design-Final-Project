@@ -299,7 +299,25 @@ h1, h2, h3 { font-family: var(--display); }
   .toolkit-section { grid-template-columns: .8fr 1.2fr; }
 }
 
-.hero-stamp, .what-orbit, .how-badge, .card-symbol, .reason-doodle, .principle-icon, .context-spark { display: none; }
+/* Expanded content sections */
+.norman-section { display: grid; gap: 1.5rem; padding-block: 4.5rem; }
+.norman-heading h2 { margin: 0; font-size: clamp(2.35rem, 9vw, 4.2rem); font-weight: 600; letter-spacing: -.075em; line-height: .98; }
+.norman-copy { max-width: 37rem; color: #46534b; }
+.norman-list { margin: 1.5rem 0; border-top: 1px solid var(--line); }
+.norman-list div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.norman-list dt { color: var(--ink); font-family: var(--display); font-weight: 700; }
+.norman-list dd { margin: 0; }
+.inclusion-principle { margin: 1.5rem 0 0; padding-left: 1rem; border-left: 3px solid var(--lime); }
+.why-context-grid { display: grid; gap: 1.5rem; padding-block: 4.5rem; }
+.why-context-grid h2 { margin: 0; font-size: clamp(2.35rem, 9vw, 4.2rem); letter-spacing: -.075em; line-height: .98; }
+.why-context-copy { max-width: 37rem; color: #46534b; }
+.why-context-copy p:last-child { margin-bottom: 0; }
+
+@media (min-width: 42rem) {
+  .norman-section { grid-template-columns: .85fr 1fr; gap: 4rem; padding-block: 6rem; }
+  .norman-list div { grid-template-columns: 9rem 1fr; }
+  .why-context-grid { grid-template-columns: .85fr 1fr; gap: 4rem; padding-block: 6rem; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
