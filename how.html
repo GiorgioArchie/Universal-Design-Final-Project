@@ -24,7 +24,81 @@
       <article class="toolkit-item"><span class="toolkit-icon" aria-hidden="true">▤</span><div><h3>Media with alternatives</h3><p>Add accurate captions and transcripts to audio/video. Describe meaningful visuals in context, and offer an audio description or equivalent when visual information matters.</p><span class="code-note">Captions + transcript + player controls</span></div></article>
     </div></section>
     <section class="checklist-section" id="starter-checklist"><div class="wrap checklist-layout"><div><p class="eyebrow">Save this for your next sprint</p><h2>The quick<br>access pass.</h2><p class="checklist-deck">Before you ship, take five minutes and try these. There is no one complete checklist for universal design: because products and people keep changing, the work continues. This is a useful place to start, not a certification.</p></div><ol class="checklist"><li><span>01</span>Can I complete the main task using only a keyboard?</li><li><span>02</span>Can I zoom in and still see and use everything?</li><li><span>03</span>Do images, controls, and links make sense without color or sight?</li><li><span>04</span>Are labels, headings, errors, and focus states clear?</li><li><span>05</span>Have people with different access needs tried it?</li></ol></div></section>
-    <section class="test-section wrap"><div><p class="eyebrow">Test like you mean it</p><h2>Tools are great.<br>People are essential.</h2></div><div class="test-copy"><p>Use automated scanners as a first pass, then test manually: unplug the mouse, increase zoom, check a screen reader, and ask disabled users to try key tasks. A clean scan does not prove a site is accessible.</p><ul><li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener noreferrer">WCAG 2.2 — W3C <span class="visually-hidden"> (opens in a new tab)</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.w3.org/WAI/ARIA/apg/" target="_blank" rel="noopener noreferrer">ARIA Authoring Practices Guide <span class="visually-hidden"> (opens in a new tab)</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.ncsu.edu/project/design-projects/sites/cud/content/principles/principles.html" target="_blank" rel="noopener noreferrer">The 7 Principles of Universal Design <span class="visually-hidden"> (opens in a new tab)</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.w3.org/WAI/test-evaluate/" target="_blank" rel="noopener noreferrer">W3C: Easy Checks &amp; evaluation <span class="visually-hidden"> (opens in a new tab)</span><span aria-hidden="true">↗</span></a></li></ul></div></section>
+    <section class="test-section wrap"><div><p class="eyebrow">Test like you mean it</p><h2>Tools are great.<br>People are essential.</h2></div><div class="test-copy"><p>Use automated scanners as a first pass, then test manually: unplug the mouse, increase zoom, check a screen reader, and ask disabled users to try key tasks. A clean scan does not prove a site is accessible.</p><ul><li><a href="https://www.w3.org/WAI/standards-guidelines/wcag/" target="_blank" rel="noopener noreferrer">WCAG 2.2 — W3C <span class="visually-hidden"> (opens in a new tab)</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.w3.org/WAI/ARIA/apg/" target="_blank" rel="noopener noreferrer">ARIA Authoring Practices Guide <span class="visually-hidden"> (opens in a new tab)</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.ncsu.edu/project/design-projects/sites/cud/content/principles/principles.html" target="_blank" rel="noopener noreferrer">The 7 Principles of Universal Design <span class="visually-hidden"> (opens in a new tab)</span><span aria-hidden="true">↗</span></a></li><li><a href="https://www.w3.org/WAI/test-evaluate/" target="_blank" rel="noopener noreferrer">W3C: Easy Checks &amp; evaluation <span class="visually-hidden"> (opens in a new tab)</span><span aria-hidden="true">↗</span></a></li></div></section>
+    <section class="practice-section wrap" aria-labelledby="practice-table-heading">
+      <div class="practice-intro">
+        <p class="eyebrow">Know where to start</p>
+        <h2 id="practice-table-heading">A quick WCAG<br>scope check.</h2>
+        <p>Use this overview to choose a starting area, then test the complete experience with people.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>WCAG principles and examples of practical checks</caption>
+          <thead>
+            <tr>
+              <th scope="col">Principle</th>
+              <th scope="col">What it means</th>
+              <th scope="col">Quick check</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Perceivable</th>
+              <td>People can perceive the content through one or more senses.</td>
+              <td>Test text contrast and provide text alternatives.</td>
+            </tr>
+            <tr>
+              <th scope="row">Operable</th>
+              <td>People can use navigation and controls.</td>
+              <td>Complete key tasks with a keyboard only.</td>
+            </tr>
+            <tr>
+              <th scope="row">Understandable</th>
+              <td>Content and interface behavior are clear.</td>
+              <td>Use visible labels and explain errors in text.</td>
+            </tr>
+            <tr>
+              <th scope="row">Robust</th>
+              <td>Content works across browsers and assistive technologies.</td>
+              <td>Check semantic HTML and screen-reader output.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="feedback-section" id="feedback" aria-labelledby="feedback-heading">
+      <div class="wrap feedback-layout">
+        <div>
+          <p class="eyebrow">Share what you noticed</p>
+          <h2 id="feedback-heading">Help us improve<br>the guide.</h2>
+          <p>Tell us what made this resource useful or what we could explain more clearly.</p>
+        </div>
+        <form class="feedback-form" action="#feedback" method="get">
+          <fieldset>
+            <legend>Your feedback</legend>
+            <div class="form-field">
+              <label for="feedback-name">Name <span class="optional">(optional)</span></label>
+              <input type="text" id="feedback-name" name="name" autocomplete="name">
+            </div>
+            <div class="form-field">
+              <label for="feedback-email">Email <span class="optional">(optional)</span></label>
+              <input type="email" id="feedback-email" name="email" autocomplete="email">
+            </div>
+            <fieldset class="feedback-topic">
+              <legend>What does this relate to?</legend>
+              <label><input type="radio" name="topic" value="content" checked> Content</label>
+              <label><input type="radio" name="topic" value="accessibility"> Accessibility</label>
+              <label><input type="radio" name="topic" value="design"> Design</label>
+            </fieldset>
+            <div class="form-field">
+              <label for="feedback-message">Message <span aria-hidden="true">(required)</span></label>
+              <textarea id="feedback-message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="button form-submit">Send feedback <span aria-hidden="true">↗</span></button>
+          </fieldset>
+        </form>
+      </div>
+    </section>
     <section class="next-page-band home-return"><div><p class="eyebrow">Keep the conversation going</p><h2>Design is never<br>done listening.</h2></div><a class="button button-dark" href="index.html">Back to the guide <span aria-hidden="true">↗</span></a></section>
   </main>
   <footer class="site-footer"><a class="wordmark footer-brand" href="index.html" aria-label="Giorgio Schepis Universal Design Guide home"><span class="brand-mark" aria-hidden="true">GS<span>↗</span></span><span class="brand-name">Giorgio Schepis<span class="brand-line">Universal Design Guide</span></span></a><p>A more usable web is a more possible web.</p><nav aria-label="Footer navigation"><a href="why.html">Why</a><a href="what.html">What</a><a href="how.html" aria-current="page">How</a></nav><span class="footer-meta">A student-made field guide · 2026</span></footer>

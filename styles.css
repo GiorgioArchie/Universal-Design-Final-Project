@@ -218,6 +218,34 @@ h1, h2, h3 { font-family: var(--display); }
 .site-footer nav a[aria-current="page"] { color: var(--lime); }
 .footer-meta { grid-column: 1 / -1; color: #c8d0c9; font-size: .57rem; }
 
+.practice-section { display: grid; gap: 2rem; padding-block: 4rem; }
+.practice-intro { max-width: 32rem; }
+.practice-intro h2 { margin: 0 0 1rem; font-size: clamp(2.35rem, 9vw, 4.2rem); letter-spacing: -.075em; line-height: .98; }
+.practice-intro > p:last-child { max-width: 28rem; color: #46534b; }
+.table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--line); }
+table { width: 100%; border-collapse: collapse; background: var(--paper); font-size: .88rem; }
+caption { padding: 1rem; border-bottom: 1px solid var(--line); background: var(--paper-deep); font-family: var(--mono); font-size: .68rem; text-align: left; }
+th, td { padding: .9rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+thead th { background: var(--ink); color: white; }
+tbody th { width: 18%; color: var(--violet); }
+tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+.feedback-section { padding-block: 4rem; background: var(--coral); }
+.feedback-layout { display: grid; gap: 2rem; }
+.feedback-layout h2 { margin: 0 0 1rem; font-size: clamp(2.35rem, 9vw, 4.2rem); letter-spacing: -.075em; line-height: .98; }
+.feedback-layout > div > p:last-child { max-width: 28rem; color: #46534b; }
+.feedback-form { padding: 1.25rem; background: var(--paper); }
+.feedback-form fieldset { margin: 0; padding: 0; border: 0; }
+.feedback-form legend { margin-bottom: 1rem; font-family: var(--display); font-size: 1.35rem; font-weight: 700; }
+.form-field { display: grid; gap: .35rem; margin-bottom: 1.1rem; }
+.form-field label { font-size: .88rem; font-weight: 700; }
+.optional { color: var(--muted); font-weight: 400; }
+.form-field input, .form-field textarea { width: 100%; min-height: 3rem; padding: .7rem .8rem; border: 2px solid var(--ink); border-radius: 0; background: white; color: var(--ink); font: inherit; }
+.form-field textarea { min-height: 8rem; resize: vertical; }
+.feedback-topic { display: grid; gap: .65rem; margin-bottom: 1.1rem; }
+.feedback-topic label { display: flex; align-items: center; gap: .55rem; }
+.feedback-topic input { width: 1.1rem; height: 1.1rem; accent-color: var(--violet); }
+.form-submit { border: 0; background: var(--ink); color: white; cursor: pointer; }
+
 @media (min-width: 42rem) {
   .wrap { width: min(100% - 4rem, 76rem); }
   .site-header { min-height: 5.25rem; padding-inline: 2rem; }
