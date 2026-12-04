@@ -50,8 +50,8 @@ a:hover { text-decoration-thickness: 2px; }
 .status-dot { display: inline-block; width: .55rem; height: .55rem; margin-right: .4rem; border-radius: 50%; background: var(--violet); vertical-align: .02rem; }
 h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 { font-family: var(--display); }
-.hero h1, .page-hero h1 { margin: 0; font-size: clamp(3.55rem, 14vw, 6.7rem); font-weight: 600; letter-spacing: -.085em; line-height: .91; }
-.hero h1 { font-size: clamp(2.9rem, 11.5vw, 6.7rem); }
+.hero h2, .page-hero h2 { margin: 0; font-size: clamp(3.55rem, 14vw, 6.7rem); font-weight: 600; letter-spacing: -.085em; line-height: .91; }
+.hero h2 { font-size: clamp(2.9rem, 11.5vw, 6.7rem); }
 .highlight-word { display: inline-block; position: relative; z-index: 0; white-space: nowrap; }
 .highlight-word::after { position: absolute; z-index: -1; right: -.05em; bottom: .02em; left: -.03em; height: .35em; background: var(--lime); content: ""; transform: rotate(-2deg); }
 .hero-intro { max-width: 33rem; margin: 1.5rem 0 1.6rem; color: #3e4a42; font-size: 1.08rem; line-height: 1.58; }
@@ -106,7 +106,7 @@ h1, h2, h3 { font-family: var(--display); }
 .page-hero { position: relative; min-height: 27rem; padding-top: 2rem; padding-bottom: 3.5rem; overflow: hidden; }
 .page-kicker { display: flex; gap: 1rem; margin-bottom: 3.8rem; color: var(--muted); font-size: .63rem; }
 .page-kicker span:first-child { color: var(--violet); }
-.page-hero h1 { position: relative; z-index: 1; font-size: clamp(3.7rem, 15vw, 7rem); }
+.page-hero h2 { position: relative; z-index: 1; font-size: clamp(3.7rem, 15vw, 7rem); }
 .page-deck { position: relative; z-index: 1; max-width: 35rem; margin: 1.4rem 0 0; color: #455149; font-size: 1.05rem; }
 .hero-stamp { position: absolute; right: 1rem; bottom: 2.3rem; display: grid; width: 6.7rem; height: 6.7rem; place-content: center; border: 1px solid var(--ink); border-radius: 50%; font-family: var(--mono); font-size: .7rem; line-height: 1.2; text-align: center; transform: rotate(10deg); }
 .why-hero { background: #f2d5b9; }
@@ -254,7 +254,7 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   .site-nav .nav-cta { display: inline-flex; align-items: center; gap: .45rem; margin-left: .25rem; padding: .55rem .8rem; border: 1px solid var(--ink); }
   .hero { grid-template-columns: 1fr; gap: 2rem; align-items: center; padding: 4.5rem 2rem; }
   .hero-art { min-height: 21rem; }
-  .hero h1 { font-size: clamp(4rem, 6.5vw, 5rem); }
+  .hero h2 { font-size: clamp(4rem, 6.5vw, 5rem); }
   .section-intro { grid-template-columns: 1.1fr .8fr; align-items: end; gap: 3rem; padding-block: 6rem 2.5rem; }
   .path-grid { grid-template-columns: repeat(3, 1fr); gap: .9rem; padding-bottom: 6rem; }
   .path-card { min-height: 19rem; padding: 1.5rem; }
@@ -263,7 +263,7 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   .closing-cta { grid-template-columns: 1fr .7fr; padding-block: 5.5rem; }
   .page-hero { min-height: 29rem; padding-top: 2.5rem; padding-bottom: 3rem; }
   .page-kicker { margin-bottom: 4.8rem; }
-  .page-hero h1 { font-size: clamp(5rem, 10vw, 8rem); }
+  .page-hero h2 { font-size: clamp(5rem, 10vw, 8rem); }
   .page-deck { font-size: 1.15rem; }
   .why-opening { grid-template-columns: 1.2fr .8fr; gap: 3rem; padding-block: 6rem; }
   .reason-item { grid-template-columns: 3rem 1fr 3rem; gap: 1rem; padding: 2rem 0; }
@@ -309,13 +309,13 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 
 @media (min-width: 60rem) {
   .hero { grid-template-columns: 1.05fr .95fr; }
-  .hero h1 { font-size: clamp(4.2rem, 7.2vw, 5.8rem); }
+  .hero h2 { font-size: clamp(4.2rem, 7.2vw, 5.8rem); }
 }
 
 @media (min-width: 68rem) {
   .hero { min-height: 37rem; grid-template-columns: 1.05fr .95fr; gap: 4rem; padding-block: 4rem; }
   .hero-art { min-height: 23rem; }
-  .hero h1 { font-size: clamp(5rem, 6.5vw, 5.8rem); }
+  .hero h2 { font-size: clamp(5rem, 6.5vw, 5.8rem); }
   .art-note strong { font-size: 3rem; }
   .path-card { min-height: 20rem; padding: 1.75rem; }
   .section-intro { padding-top: 7.5rem; }
